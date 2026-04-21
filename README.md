@@ -39,14 +39,35 @@ This project uses IoT sensors to monitor the usage and cleanliness of public toi
 
 ##  Circuit Connections
 
-### ESP32 Connections:
-- VIN → Power Supply (5V)  
-- GND → Ground  
-- D34 → PIR Sensor OUT  
-- D27 → MQ-135 Analog Output  
-- D25 → Green LED  
-- D32 → Red LED  
+###  ESP32 Connections
+- **VIN** → Power Supply (+5V)  
+- **GND** → Ground  
+- **D34** → PIR Sensor OUT pin  
+- **D27** → MQ-135 Gas Sensor (Analog Output)  
+- **D25** → Green LED (Vacant Indicator)  
+- **D32** → Red LED (Occupied Indicator)  
 
+
+###  PIR Sensor Connections
+- **VCC** → ESP32 5V  
+- **GND** → ESP32 GND  
+- **OUT** → ESP32 D34  
+
+
+###  MQ-135 Gas Sensor Connections
+- **VCC** → ESP32 5V  
+- **GND** → ESP32 GND  
+- **A0** → ESP32 D27 (Analog Pin)  
+
+
+###  LED Connections
+- **Green LED (Vacant)**  
+  - Positive → ESP32 D25  
+  - Negative → GND  
+
+- **Red LED (Occupied)**  
+  - Positive → ESP32 D32  
+  - Negative → GND  
 
 
 ##  Features
@@ -55,7 +76,6 @@ This project uses IoT sensors to monitor the usage and cleanliness of public toi
 - Automatic alerts for maintenance  
 - Visual indication using LEDs  
 - Remote monitoring via Blynk App  
-
 
 
 ##  Output
