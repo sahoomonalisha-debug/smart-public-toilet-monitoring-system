@@ -86,6 +86,11 @@ This project uses IoT sensors to monitor the usage and cleanliness of public toi
 
 ##  Project Images
 
+### Hardware Setup
+
+<img width="1249" height="575" alt="image" src="https://github.com/user-attachments/assets/eb5669be-cadf-47c9-8751-99ab6d1188dd" />
+
+
 ### Working Model - 1
 
 <img width="166" height="221" alt="image" src="https://github.com/user-attachments/assets/499e997d-12fe-4f17-879b-90b28c640809" />
